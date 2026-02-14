@@ -2,99 +2,129 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prodigy Navbar | Premium Navigation</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Professional website with a fixed navigation menu featuring scroll-aware transitions and hover effects." />
+    <title>Prodigy — Fixed Navigation Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-    <header>
-        <nav id="navbar" class="navbar" aria-label="Main Navigation">
-            <div class="container">
-                <div class="logo">
-                    <a href="#" aria-label="Prodigy Home">PRODIGY<span>.</span></a>
-                </div>
-                <ul class="nav-links" role="menubar">
-                    <li role="none"><a href="#home" class="nav-item" role="menuitem">Home</a></li>
-                    <li role="none"><a href="#about" class="nav-item" role="menuitem">About</a></li>
-                    <li role="none"><a href="#services" class="nav-item" role="menuitem">Services</a></li>
-                    <li role="none"><a href="#portfolio" class="nav-item" role="menuitem">Portfolio</a></li>
-                    <li role="none"><a href="#contact" class="nav-item" role="menuitem">Contact</a></li>
-                </ul>
-                <div class="nav-cta">
-                    <a href="#" class="btn-primary">Get Started</a>
-                </div>
-            </div>
+
+    <!-- ===== Fixed Navigation ===== -->
+    <header id="site-header">
+        <nav id="navbar" aria-label="Primary navigation">
+            <a href="#" class="nav-brand">Prodigy</a>
+
+            <ul class="nav-links" role="list">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
+    <!-- ===== Main Content ===== -->
     <main>
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <h1>Modern Web Navigation</h1>
-                <p>Experience a seamless, interactive, and beautifully designed fixed menu that adapts to your scroll
-                    journey.</p>
-                <div class="scroll-indicator">
-                    <span>Scroll Down</span>
-                    <div class="arrow"></div>
+
+        <!-- Hero -->
+        <section id="hero" class="section section--hero">
+            <div class="section__inner">
+                <h1 class="hero__title">We Build Digital Experiences</h1>
+                <p class="hero__subtitle">Crafting modern, accessible, and high-performance web solutions that leave a
+                    lasting impression.</p>
+                <a href="#services" class="hero__cta">Explore Our Work</a>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section section--about">
+            <div class="section__inner">
+                <h2 class="section__heading">About Us</h2>
+                <p class="section__text">We are a team of passionate designers and developers dedicated to creating
+                    exceptional digital products. Our approach blends clean aesthetics with robust engineering to
+                    deliver solutions that perform beautifully.</p>
+                <p class="section__text">With years of experience across industries, we understand what it takes to turn
+                    an idea into a polished, production-ready product. Every pixel, every interaction, every line of
+                    code is intentional.</p>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section section--services">
+            <div class="section__inner">
+                <h2 class="section__heading">Our Services</h2>
+                <div class="cards">
+                    <article class="card">
+                        <span class="card__icon">🎨</span>
+                        <h3 class="card__title">UI / UX Design</h3>
+                        <p class="card__text">Intuitive interfaces and seamless user experiences grounded in research
+                            and creativity.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card__icon">💻</span>
+                        <h3 class="card__title">Web Development</h3>
+                        <p class="card__text">Responsive, performant websites built with modern standards and best
+                            practices.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card__icon">🚀</span>
+                        <h3 class="card__title">Digital Strategy</h3>
+                        <p class="card__text">Data-driven strategies that amplify your brand presence and drive
+                            measurable growth.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section id="about" class="content-section">
-            <div class="container">
-                <h2>About This Design</h2>
-                <div class="grid">
-                    <div class="card">
-                        <h3>Semantic HTML</h3>
-                        <p>Built using accessible and meaningful elements for better SEO and assistive technologies.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Fixed Positioning</h3>
-                        <p>The navigation stays locked to the top, providing constant access to site navigation.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Smart Interactivity</h3>
-                        <p>JavaScript monitors scroll position to trigger elegant visual transformations.</p>
-                    </div>
+        <!-- Portfolio -->
+        <section id="portfolio" class="section section--portfolio">
+            <div class="section__inner">
+                <h2 class="section__heading">Portfolio</h2>
+                <div class="cards">
+                    <article class="card card--portfolio">
+                        <div class="card__image-placeholder">Project&nbsp;Alpha</div>
+                        <h3 class="card__title">Project Alpha</h3>
+                        <p class="card__text">A comprehensive SaaS dashboard redesign that boosted user engagement by 40
+                            %.</p>
+                    </article>
+                    <article class="card card--portfolio">
+                        <div class="card__image-placeholder">Project&nbsp;Beta</div>
+                        <h3 class="card__title">Project Beta</h3>
+                        <p class="card__text">An e-commerce platform rebuilt for speed, accessibility, and mobile-first
+                            performance.</p>
+                    </article>
+                    <article class="card card--portfolio">
+                        <div class="card__image-placeholder">Project&nbsp;Gamma</div>
+                        <h3 class="card__title">Project Gamma</h3>
+                        <p class="card__text">A real-time analytics tool with rich data visualisations and an intuitive
+                            control panel.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section id="services" class="content-section accent">
-            <div class="container">
-                <h2>Scroll Interactivity</h2>
-                <p>As you scroll past the first 50 pixels, the menu transitions from transparent to a polished glass
-                    morphism effect, reducing height and enhancing depth with a subtle shadow.</p>
+        <!-- Contact -->
+        <section id="contact" class="section section--contact">
+            <div class="section__inner">
+                <h2 class="section__heading">Get in Touch</h2>
+                <p class="section__text">Have a project in mind? We'd love to hear about it. Drop us a line and let's
+                    make something great together.</p>
+                <a href="mailto:hello@prodigy.dev" class="hero__cta">Contact Us</a>
             </div>
         </section>
 
-        <section id="portfolio" class="content-section">
-            <div class="container">
-                <h2>Visual Excellence</h2>
-                <p>Hover over the navigation items to see subtle micro-animations and color transitions that guide the
-                    user's eye.</p>
-            </div>
-        </section>
-
-        <section id="contact" class="content-section accent">
-            <div class="container">
-                <h2>Ready to Build?</h2>
-                <p>This implementation follows modern best practices for front-end development.</p>
-            </div>
-        </section>
     </main>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Prodigy WD. All rights reserved.</p>
-        </div>
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Prodigy. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>
